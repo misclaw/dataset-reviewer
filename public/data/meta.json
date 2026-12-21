@@ -1,23 +1,23 @@
 {
   "model": "Xenova/bge-small-en-v1.5",
   "dim": 384,
-  "count": 5015,
+  "count": 5034,
   "quant": "int8/127",
   "normalized": true,
   "query_prefix": "Represent this sentence for searching relevant passages: ",
   "files": {
     "papers.slim.jsonl.gz": {
       "parts": 1,
-      "size": 3058198,
+      "size": 3070507,
       "part_sizes": [
-        3058198
+        3070507
       ]
     },
     "emb_int8.bin": {
       "parts": 1,
-      "size": 1925760,
+      "size": 1933056,
       "part_sizes": [
-        1925760
+        1933056
       ]
     }
   }
